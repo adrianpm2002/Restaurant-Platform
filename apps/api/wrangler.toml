@@ -1,0 +1,6 @@
+name = "restaurant-platform-api"
+main = "src/index.ts"
+compatibility_date = "2025-03-01"
+
+[vars]
+CORS_ORIGINS = "http://localhost:5173"
